@@ -25,7 +25,7 @@ public class senhaforte {
             switch (menu) {
 
                 case 1:
-                    System.out.println("\n--- Definicao de senha ---");
+                    System.out.println("\n Definicao de senha: ");
                     System.out.println("Digite sua senha ( no minimo 12 digitos, 1 letra maiuscula e 1 caractere especial):");
                     String tentativa = usuario.nextLine();
 
@@ -67,7 +67,7 @@ public class senhaforte {
                     break;
 
                 case 2:
-                    System.out.println("\n Verificação de senha ");
+                    System.out.println("\n Verificação de senha: ");
                     if (senhaPrincipal.length() == 0) {
                         System.out.println("A senha ainda não foi cadastrada");
                     } else {
@@ -76,9 +76,9 @@ public class senhaforte {
                     break;
 
                 case 3:
-                    System.out.println("\n Teste de senha ");
+                    System.out.println("\n Teste de senha: ");
                     if (senhaPrincipal.length() == 0){
-                        System.out.println("Cadastre uma senha primeiro (opção 1)!");
+                        System.out.println("A senha ainda não foi cadastrada");
                     } else {
                         System.out.print("Digite sua senha para testar: ");
                         String senhaDigitada = usuario.nextLine();
